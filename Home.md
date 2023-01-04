@@ -20,6 +20,7 @@ Example :
 
 ![image](https://user-images.githubusercontent.com/16307466/210540934-7865dde7-ca06-4b43-b4e3-fa68e5250393.png)
 
+___________________________________________________________________________________________________________________________________________________
 
 **UseReducer** 
 An alternative to useState. Accepts a reducer of type (state, action) => newState, and returns the current state paired with a dispatch method.
@@ -29,16 +30,22 @@ Syntax : const [state, dispatch] = useReducer(reducer, initialArg, init);
 useReducer is usually preferable to useState when **you have complex state logic that involves multiple sub-values or when the next state depends on the previous one**. useReducer also lets you optimize performance for components that trigger deep updates because you can pass dispatch down instead of callbacks.
 
 Example : 
-Declare reducer
+Declare reducer :
+
 ![image](https://user-images.githubusercontent.com/16307466/210554507-a778a3fa-874c-4a73-b1e9-dd2fe03af0b1.png)
 
-Functions
+Functions : 
+
 ![image](https://user-images.githubusercontent.com/16307466/210554661-17d65ccc-48b6-48c8-9eba-66087f2d067c.png)
 
-Call reducer function as shown in following image,
+Call reducer function as shown in the following image : 
+
 ![image](https://user-images.githubusercontent.com/16307466/210554819-51e11835-a570-416e-b51f-31085f4105ff.png)
 
 
+**useState VS useReducer**
+
+![image](https://user-images.githubusercontent.com/16307466/210555973-81f639c6-1282-496c-b583-946a2a9b3d09.png)
 
 
 
