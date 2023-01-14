@@ -49,6 +49,6 @@ Call reducer function as shown in the following image :
 
 
 
-
+React will Re-Evaluate components when there is a change in State, Props, and Context.  It performs diff with Real DOM and React DOM and adds changes in DOM.
 
 
