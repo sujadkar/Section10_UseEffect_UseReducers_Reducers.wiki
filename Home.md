@@ -71,37 +71,11 @@ As Javascript uses Closures i.e Function is remembered in memory.so here we must
 
 **Closures in JS**
 
-   var sum = function(a){
-            console.log("sum function a " + a);
-            var c = 10;
-            return function(b){
-                return a+b+c;
-            }
+![image](https://user-images.githubusercontent.com/16307466/212627508-cb57ae4d-d1e8-4708-9126-e7c98d6ab779.png)
 
-           }
-           
-           var storage = sum(5);
-           console.log(storage(100));
 
-Here, the sum is a function containing anonymous function which returns sum of a,b,c. Storage is variable having reference of sum(5). When we call storage(100) it will return 115.
 
-var sum = function(a,b,c){
-            console.log("sum function a " + a);
-            var c = 10;
-            return {
-                getSumTwo:function(){
-                return a+b;
-                },
-                getSumThree:function(){
-                return a+b+c;
-                }
-            }
-           }
-           
-           var storage = sum(3,5,8);
-           console.log(storage.getSumTwo());
-           console.log(storage.getSumThree());
+Here, the sum is a function containing an anonymous function which returns the sum of a,b, and c. Storage is variable having reference of sum(5). When we call storage(100) it will return 115.
 
-           var storage1 = sum(5,5,8);
-           console.log(storage1.getSumTwo());
-           console.log(storage1.getSumThree());
+![image](https://user-images.githubusercontent.com/16307466/212627664-ed07bcfb-f12b-410b-b104-22d2b5df7034.png)
+
