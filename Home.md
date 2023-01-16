@@ -51,4 +51,20 @@ Call reducer function as shown in the following image :
 
 React will Re-Evaluate components when there is a change in State, Props, and Context.  It performs diff with Real DOM and React DOM and adds changes in DOM.
 
+**useCallback** :- To optimize React components' rendering, we should use a useCallback hook. It will cache function that we pass to this hook and it also takes a dependency. It either returns the cache function or the currently given function.  
 
+Syntax:
+
+`const memoizedCallback = useCallback(`
+  `() => {`
+    `doSomething(a, b);`
+  `},`
+  `[a, b],`
+`);`
+
+Here doSomething method will be cache in React memory. It will not reevaluate each time.
+useCallback(fn, deps) is equivalent to useMemo(() => fn, deps).
+
+Note: Every value used inside dependencies should be referred in dependencies.
+
+ 
