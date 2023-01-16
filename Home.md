@@ -66,7 +66,7 @@ Here doSomething method will be cached in React memory. It will not reevaluate e
 useCallback(fn, deps) is equivalent to useMemo(() => fn, deps).
 
 **How is useMemo different from useCallback?** 
-The main difference between useMemo and useCallback hook is, **useMemo returns memoized value** and **useCallback returns memoised function**.
+The main difference between useMemo and useCallback hook is, **useMemo returns memoized value/data** and **useCallback returns memoised function**.
 
 Note: Every value used inside dependencies should be referred in dependencies.
 
