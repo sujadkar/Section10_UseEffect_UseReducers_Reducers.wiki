@@ -71,40 +71,38 @@ As Javascript uses Closures i.e Function is remembered in memory.so here we must
 
 **Closures in JS**
 
-`**   var sum = function(a){**`
-            `**console.log("sum function a " + a);**`
-            `**var c = 10;**`
-            `**return function(b){**`
-                `**return a+b+c;**`
-            `**}**`
+`    var sum = function(a){`
+            `console.log("sum function a " + a);`
+            `var c = 10;`
+            `return function(b){`
+                `return a+b+c;`
+            `}`
 
-           `**}**`
+           `}`
            
-           `**var storage = sum(5);**`
-           `**console.log(storage(100));**`
-
+           `var storage = sum(5);`
+           `console.log(storage(100));`
 
 Here, the sum is a function containing anonymous function which returns sum of a,b,c. Storage is variable having reference of sum(5). When we call storage(100) it will return 115.
 
 
-`**        var sum = function(a,b,c){**`
-            `**console.log("sum function a " + a);**`
-            `**var c = 10;**`
-            `**return {**`
-                `**getSumTwo:function(){**`
-                `**return a+b;**`
-                `**},**`
-                `**getSumThree:function(){**`
-                `**return a+b+c;**`
-                `**}**`
-            `**}**`
-           `**}**`
+`var sum = function(a,b,c){`
+            `console.log("sum function a " + a);`
+            `var c = 10;`
+            `return {`
+                `getSumTwo:function(){`
+                `return a+b;`
+                `},`
+                `getSumThree:function(){`
+                `return a+b+c;`
+                `}`
+            `}`
+           `}`
            
-           `**var storage = sum(3,5,8);**`
-           `**console.log(storage.getSumTwo());**`
-           `**console.log(storage.getSumThree());**`
+           `var storage = sum(3,5,8);`
+           `console.log(storage.getSumTwo());`
+           `console.log(storage.getSumThree());`
 
-           `**var storage1 = sum(5,5,8);**`
-           `**console.log(storage1.getSumTwo());**`
-           `**console.log(storage1.getSumThree());**`
-
+           `var storage1 = sum(5,5,8);`
+           `console.log(storage1.getSumTwo());`
+           `console.log(storage1.getSumThree());`
